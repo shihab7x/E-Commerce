@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Shop | Best E-commerce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .product-card:hover { transform: translateY(-5px); transition: 0.3s; }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">PREMIUM<span class="text-gray-800">SHOP</span></h1>
+            <div class="hidden md:flex space-x-6 font-medium">
+                <a href="#" class="hover:text-blue-600">Home</a>
+                <a href="#" class="hover:text-blue-600">Shop</a>
+                <a href="#" class="hover:text-blue-600">Categories</a>
+                <a href="#" class="hover:text-blue-600">Contact</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <i class="fa-solid fa-magnifying-glass cursor-pointer"></i>
+                <div class="relative">
+                    <i class="fa-solid fa-cart-shopping text-xl cursor-pointer"></i>
+                    <span class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full px-1">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-blue-600 text-white py-16 px-4">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <h2 class="text-4xl md:text-6xl font-bold mb-4">সেরা পণ্যে সেরা অফার!</h2>
+                <p class="text-lg mb-6">আমাদের প্রিমিয়াম কালেকশন থেকে আজই অর্ডার করুন এবং জিতে নিন আকর্ষণীয় ডিসকাউন্ট।</p>
+                <button class="bg-white text-blue-600 px-8 py-3 rounded-full font-bold shadow-lg hover:bg-gray-100">Shop Now</button>
+            </div>
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Hero Image" class="rounded-lg shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <section class="container mx-auto py-12 px-4">
+        <h3 class="text-3xl font-bold mb-8 text-center text-gray-800">আমাদের কালেকশন</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8">
+            
+            <div class="bg-white p-4 rounded-xl shadow-md product-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h4 class="text-lg font-semibold">Premium Headphones</h4>
+                <p class="text-blue-600 font-bold mt-2">$299.00</p>
+                <button class="w-full mt-4 bg-gray-800 text-white py-2 rounded-lg hover:bg-blue-600 transition">Add to Cart</button>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl shadow-md product-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h4 class="text-lg font-semibold">Smart Watch Series 7</h4>
+                <p class="text-blue-600 font-bold mt-2">$199.00</p>
+                <button class="w-full mt-4 bg-gray-800 text-white py-2 rounded-lg hover:bg-blue-600 transition">Add to Cart</button>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl shadow-md product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h4 class="text-lg font-semibold">Sports Running Shoes</h4>
+                <p class="text-blue-600 font-bold mt-2">$89.00</p>
+                <button class="w-full mt-4 bg-gray-800 text-white py-2 rounded-lg hover:bg-blue-600 transition">Add to Cart</button>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl shadow-md product-card">
+                <img src="https://images.unsplash.com/photo-1585333127302-c29011b0b9de?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h4 class="text-lg font-semibold">Ergonomic Mouse</h4>
+                <p class="text-blue-600 font-bold mt-2">$45.00</p>
+                <button class="w-full mt-4 bg-gray-800 text-white py-2 rounded-lg hover:bg-blue-600 transition">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-10 text-center">
+        <p>&copy; 2026 Premium Shop. All Rights Reserved.</p>
+        <div class="flex justify-center space-x-6 mt-4">
+            <a href="#" class="hover:text-blue-500"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="hover:text-blue-500"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="hover:text-blue-500"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+    </footer>
+
+</body>
+                                                                                                  </html>
